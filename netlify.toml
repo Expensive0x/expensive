@@ -1,0 +1,8 @@
+[build]
+  command = "mkdir -p dist && cp tattoo-studio.html dist/index.html"
+  publish = "dist"
+
+[[redirects]]
+  from = "/tattoo-studio.html"
+  to = "/"
+  status = 301
